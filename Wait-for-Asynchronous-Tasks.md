@@ -1,6 +1,6 @@
 Some MeiliSearch operations are asynchronous, e.g. the document addition or the settings update. They will be put in a queue and will be executed in turn (asynchronously).
 
-[_More about the asynchronous tasks of MeiliSearch_](https://docs.meilisearch.com/guides/advanced_guides/asynchronous_updates.html)
+[_More about the asynchronous tasks of MeiliSearch_](https://docs.meilisearch.com/learn/advanced/asynchronous_updates.html)
 
 **You might need to wait for the complete execution of this task before executing the rest of your code.**<br>
 The `wait_for_pending_update` method makes the task synchronous:
