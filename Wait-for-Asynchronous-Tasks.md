@@ -3,6 +3,11 @@ Some MeiliSearch operations are asynchronous, e.g. the document addition or the 
 [_More about the asynchronous tasks of MeiliSearch_](https://docs.meilisearch.com/learn/advanced/asynchronous_updates.html)
 
 **You might need to wait for the complete execution of this task before executing the rest of your code.**<br>
+
+🚨 The following methods should not be used in production!
+
+## `wait_for_pending_update`
+
 The `wait_for_pending_update` method makes the task synchronous:
 
 ```ruby
@@ -42,3 +47,14 @@ Adding Le Petit Prince...
 Addition done!
 [MeiliSearch has now finished adding the document, but not before the "Addition done!" was written]
 ```
+
+## Bang (`!`) methods
+
+This library provides the following synchronous methods:
+- `add_documents!`
+- `update_documents!`
+- `delete_documents!`
+- `delete_document!`
+- `delete_all_documents!`
+
+These methods stop your code execution until the asynchronous task has been processed by MeilSearch.
