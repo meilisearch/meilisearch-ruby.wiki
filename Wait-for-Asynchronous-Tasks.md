@@ -1,6 +1,6 @@
-Some MeiliSearch operations are asynchronous, e.g. the document addition or the settings update. They will be put in a queue and will be executed in turn (asynchronously).
+Some Meilisearch operations are asynchronous, e.g. the document addition or the settings update. They will be put in a queue and will be executed in turn (asynchronously).
 
-[_More about the asynchronous tasks of MeiliSearch_](https://docs.meilisearch.com/learn/advanced/asynchronous_updates.html)
+[_More about the asynchronous tasks of Meilisearch_](https://docs.meilisearch.com/learn/advanced/asynchronous_updates.html)
 
 **You might need to wait for the complete execution of this task before executing the rest of your code.**<br>
 
@@ -30,7 +30,7 @@ puts 'Addition done!'
 
 ```text
 Adding Le Petit Prince...
-[MeiliSearch has finished adding the document]
+[Meilisearch has finished adding the document]
 Addition done!
 ```
 
@@ -45,7 +45,7 @@ puts 'Addition done!'
 ```text
 Adding Le Petit Prince...
 Addition done!
-[MeiliSearch has now finished adding the document, but not before the "Addition done!" was written]
+[Meilisearch has now finished adding the document, but not before the "Addition done!" was written]
 ```
 
 ## Bang (`!`) methods
