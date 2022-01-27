@@ -1,6 +1,6 @@
 The `Client` constructor can take the following parameters:
-- `url`: the URL to reach the MeiliSearch server.
-- `api_key` (optional): the API key to access the MeiliSearch server.
+- `url`: the URL to reach the Meilisearch server.
+- `api_key` (optional): the API key to access the Meilisearch server.
 - `options` (optional): to set a custom `timeout` (default: `1s`) or a maximum number of retries with `max_retries` (default: `0`).
 
 Here is the basic way to use the `Client`:
